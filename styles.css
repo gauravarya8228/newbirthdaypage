@@ -1,0 +1,94 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.photo{
+  width: 140px;
+  height: 80px;
+  border: 2px solid beige;
+  background-image: url('dham.jpg');
+  background-size: cover;
+}
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url('dik22.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+  padding: 20px;
+}
+
+/* Overlay (optional for readability) */
+.hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+ 
+  z-index: 1;
+}
+
+/* Content */
+.content {
+  position: relative;
+  z-index: 2;
+}
+
+.content h1 {
+  font-size: 1xem;
+  margin-bottom: 40px;  
+}
+
+.content p {
+  font-size: 1.5em;
+}
+
+/* Slide Up Animation */
+.slide-up {
+  
+  color: rgb(232, 199, 227);
+  opacity: 0;
+  transform: translateY(500px);
+  animation: slideUp 1s forwards;
+}
+
+.slide-up.delay {
+  animation-delay: 0.5s;
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .content h1{
+    
+    font-size: 2em;
+    font-size: 40PX;font-weight: 900;
+  }
+
+  .content p {
+    font-size: 12px;
+    font-weight: 700;
+  }
+  
+}
